@@ -1,0 +1,12 @@
+person_name = input("Enter your name: ")
+daily_minutes = 30
+goal_name = input("Enter your goal: ")
+target_month = input("Enter the target month to achieve your goal: ")
+print("\nMY PERSONAL GOAL PLAN\n")
+print("Name:" , person_name)
+print("Daily practise:", daily_minutes, "minutes")
+print("Status:", end=" ")
+print("Not started")
+print("Reminder:", end=" -")
+print("Practise every day!")
+print(person_name, "plans to work on", goal_name, "for", daily_minutes, "minutes every day until", target_month)
